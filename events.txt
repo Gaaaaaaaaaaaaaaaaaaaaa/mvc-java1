@@ -1,0 +1,4 @@
+09/21/2224;gaaaaaaaaaaaaaa;DAILY;aasda@asd;0
+10/13/3142;asdad;WEEKLY;adadsad;0
+10/13/3142;asdad;MONTHLY;afaad;0
+10/13/3142;dsadad;DAILY;123131as;1
